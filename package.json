@@ -57,7 +57,7 @@
     "xrpl": "^5.0.0"
   },
   "devDependencies": {
-    "@cyclonedx/cyclonedx-npm": "4.0.2",
+    "@cyclonedx/cyclonedx-npm": "7.0.1",
     "@types/inquirer": "^8.2.10",
     "@types/node": "^22.0.0",
     "tsx": "^4.7.0",
